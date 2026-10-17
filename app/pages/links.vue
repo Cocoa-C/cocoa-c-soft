@@ -61,7 +61,7 @@ useHead({
                     <FriendLinks 
                         name="Yatori" 
                         avatar="https://avatars.githubusercontent.com/u/118044114?v=4" 
-                        to="https://www.yatori.cc/links" 
+                        to="https://www.yatori.cc" 
                     />
                 </div>
             </div>
