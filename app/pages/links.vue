@@ -57,6 +57,13 @@ useHead({
                         to="https://mochizunda.dev" 
                     />
                 </div>
+				<div class="link-wrapper">
+                    <FriendLinks 
+                        name="Yatori" 
+                        avatar="https://avatars.githubusercontent.com/u/118044114?v=4" 
+                        to="https://www.yatori.cc/links" 
+                    />
+                </div>
             </div>
         </div>
     </div>
